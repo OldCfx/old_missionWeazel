@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" style="display: none;">
+        <div class="contract-card">
+            <div class="card-header">
+                <span class="brand-weazel">WEAZEL NEWS</span>
+                <span class="doc-type">CONTRAT INDÉPENDANT</span>
+            </div>
+            <div class="card-body">
+                <div class="info-section">
+                    <div class="info-block">
+                        <div class="info-title">OBJECTIF</div>
+                        <div class="info-text">Localiser et photographier le sujet assigné. La cible a été signalée dans la zone indiquée sur votre positionneur GPS.</div>
+                    </div>
+                    <div class="info-block">
+                        <div class="info-title">DIRECTIVES</div>
+                        <ul class="info-list">
+                            <li>Rejoindre la position indiquée.</li>
+                            <li>Cadrer le sujet de face.</li>
+                            <li>Maintenir l'objectif fixe pendant 5 secondes.</li>
+                            <li>Retourner au point de contact pour le paiement.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="photo-section">
+                    <div class="photo-frame">
+                        <img id="target-image" src="" alt="Cible">
+                    </div>
+                    <div class="photo-caption">SUJET À PHOTOGRAPHIER</div>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button id="btn-cancel" class="btn btn-outline">REFUSER</button>
+                <button id="btn-accept" class="btn btn-solid">ACCEPTER LE CONTRAT</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
